@@ -60,3 +60,10 @@ Offener, vollständig anonymisierter Messdatensatz von **[Fame4You (KI-Agentur, 
 Daten und Auswertung stehen unter **CC BY 4.0** zur freien Verwendung in Presse, Forschung und Fachbeiträgen mit Quellenangabe:
 
 > **Quelle:** Fame4You — KI-Sichtbarkeit im Ruhrgebiet 2026 (`https://www.fame4you.io/blog/ki-sichtbarkeit-ruhrgebiet-studie-2026`)
+
+## Öffentlicher Remote MCP-Server (SEO & GEO Audit)
+
+Die Prüf-Engine dieser Studie ist auch als kostenloser, zustandsloser Remote-MCP-Server (Streamable HTTP / JSON-RPC 2.0, ohne API-Key) für Claude Desktop, Cursor und KI-Agenten verfügbar:
+
+- **MCP-Endpunkt:** `https://www.fame4you.io/api/mcp`
+- **MCP-Repository & Doku:** [Keystroke-droid/fame4you-geo-mcp](https://github.com/Keystroke-droid/fame4you-geo-mcp) · [fame4you.io/website-check#mcp](https://www.fame4you.io/website-check#mcp)
